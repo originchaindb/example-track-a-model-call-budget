@@ -1,0 +1,20 @@
+[
+  {
+    "id": "A",
+    "sent": 100,
+    "received": 20,
+    "cached": 40
+  },
+  {
+    "id": "B",
+    "sent": 200,
+    "received": 50,
+    "cached": 100
+  },
+  {
+    "id": "C",
+    "sent": 80,
+    "received": 30,
+    "cached": 0
+  }
+]
