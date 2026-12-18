@@ -1,6 +1,6 @@
 # Track a model call budget
 
-**Machine translation platforms** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#4009) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#track-a-model-call-budget)
+**Machine translation platforms** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#4009)
 
 **Which part of the workload could caching save?** A translation app reuses long instructions. Counting every input token as fresh work would hide how much of the prompt came from the cache.
 
